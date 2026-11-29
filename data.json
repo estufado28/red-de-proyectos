@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-22T22:15-03:00",
+ "actualizado": "2026-11-29T20:59-03:00",
  "proyectos": [
   {
    "area": "prog",
@@ -181,7 +181,7 @@
    "area": "prog",
    "corto": "IngredIA",
    "descripcion": "Web app que arma recetas bajas en calorías con lo que tenés a mano ese día.",
-   "estado": "activo",
+   "estado": "pausa",
    "nombre": "IngredIA",
    "orden": 3,
    "tareas": [
@@ -229,12 +229,12 @@
    "area": "prog",
    "corto": "Kindlet",
    "descripcion": "Revivir la tablet vieja con una app propia para leer PDF y escuchar música.",
-   "estado": "pausa",
+   "estado": "activo",
    "nombre": "Kindlet",
    "orden": 10,
    "tareas": [
     {
-     "hecha": false,
+     "hecha": true,
      "texto": "Limpiar Android de lo que sobra"
     },
     {
@@ -254,7 +254,7 @@
      "texto": "Probar que ande fluida"
     }
    ],
-   "ultimaActividad": "2026-10-18T12:00:00-03:00",
+   "ultimaActividad": "2026-11-23T01:48:30.477Z",
    "id": "kindlet"
   },
   {
@@ -570,35 +570,35 @@
    "orden": 11,
    "tareas": [
     {
-     "hecha": false,
+     "hecha": true,
      "texto": "Ver por qué no sincroniza"
     },
     {
-     "hecha": false,
+     "hecha": true,
      "texto": "Probar otra app o firmware"
     },
     {
-     "hecha": false,
+     "hecha": true,
      "texto": "Que muestre bien la hora"
     },
     {
-     "hecha": false,
+     "hecha": true,
      "texto": "Darle una nueva vida útil"
     }
    ],
-   "ultimaActividad": "2026-11-06T12:00:00-03:00",
+   "ultimaActividad": "2026-11-23T01:48:46.885Z",
    "id": "smartwatch"
   },
   {
    "area": "crea",
    "corto": "Fábulas TikTok",
    "descripcion": "Videos 2D educativos con frutas, estilo dibujos viejos y música clásica.",
-   "estado": "pausa",
+   "estado": "activo",
    "nombre": "Fábulas TikTok",
    "orden": 3,
    "tareas": [
     {
-     "hecha": true,
+     "hecha": false,
      "texto": "Definir el estilo visual y musical"
     },
     {
@@ -618,7 +618,7 @@
      "texto": "Producir en cantidad (meta 20 por día)"
     }
    ],
-   "ultimaActividad": "2026-10-11T12:00:00-03:00",
+   "ultimaActividad": "2026-11-26T12:22:44.843Z",
    "id": "videos-tiktok"
   },
   {
@@ -803,6 +803,14 @@
    "hechas": 23,
    "pct": 38,
    "total": 60
+  },
+  {
+   "fecha": "2026-11-29",
+   "n": 105706,
+   "pct": 43,
+   "hechas": 26,
+   "total": 61,
+   "aprendizajes": 12
   }
  ]
 }
