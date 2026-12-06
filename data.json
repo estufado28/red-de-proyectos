@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T20:59-03:00",
+ "actualizado": "2026-12-06T20:59-03:00",
  "proyectos": [
   {
    "area": "prog",
@@ -464,7 +464,7 @@
   {
    "area": "prog",
    "corto": "Parlante",
-   "descripcion": "Parlante Bluetooth con los parlantes de la tele Crown y carcasa de cassette gigante impresa en 3D.",
+   "descripcion": "Parlante Bluetooth con los parlantes de la tele Crown y carcasa impresa en 3D estilo panel de búnker.",
    "estado": "activo",
    "nombre": "Parlante Cassette",
    "orden": 9,
@@ -478,12 +478,20 @@
      "texto": "Elegir el diseño: cassette gigante"
     },
     {
+     "hecha": true,
+     "texto": "Medir los parlantes y los tornillos"
+    },
+    {
+     "hecha": true,
+     "texto": "Diseño final: panel de búnker con manija de caño"
+    },
+    {
      "hecha": false,
      "texto": "Comprar el módulo amplificador Bluetooth"
     },
     {
      "hecha": false,
-     "texto": "Modelar la carcasa"
+     "texto": "Modelar la carcasa en piezas por color"
     },
     {
      "hecha": false,
@@ -494,7 +502,7 @@
      "texto": "Armar y probar"
     }
    ],
-   "ultimaActividad": "2026-11-19T12:00:00-03:00",
+   "ultimaActividad": "2026-12-06T15:00:00-03:00",
    "id": "parlante-cassette"
   },
   {
@@ -785,6 +793,16 @@
    "origen": "ingredia",
    "texto": "Web app instalable: funciona como app en iPhone y Android sin pasar por las tiendas",
    "id": "a018"
+  },
+  {
+   "destinos": [
+    "impresora-3d",
+    "parlante-cassette"
+   ],
+   "fecha": "2026-12-06T15:00:00-03:00",
+   "origen": "parlante-cassette",
+   "texto": "Separar las piezas de una impresión por color, así se cambia el filamento una sola vez",
+   "id": "a020"
   }
  ],
  "historial": [
@@ -807,10 +825,18 @@
   {
    "fecha": "2026-11-29",
    "n": 105706,
-   "pct": 43,
+   "aprendizajes": 12,
    "hechas": 26,
-   "total": 61,
-   "aprendizajes": 12
+   "pct": 43,
+   "total": 61
+  },
+  {
+   "fecha": "2026-12-06",
+   "n": 105707,
+   "pct": 44,
+   "hechas": 28,
+   "total": 63,
+   "aprendizajes": 13
   }
  ]
 }
