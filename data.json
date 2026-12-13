@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T20:59-03:00",
+ "actualizado": "2026-12-13T20:59-03:00",
  "proyectos": [
   {
    "area": "prog",
@@ -100,6 +100,102 @@
    ],
    "ultimaActividad": "2026-10-09T12:00:00-03:00",
    "id": "bot-binance"
+  },
+  {
+   "area": "crea",
+   "corto": "Neón",
+   "descripcion": "Carteles de neón LED de 80 × 40 cm impresos en 3D por partes en la Ender 3 Neo.",
+   "estado": "activo",
+   "nombre": "Carteles de Neón",
+   "orden": 9,
+   "tareas": [
+    {
+     "hecha": true,
+     "texto": "Primer cartel impreso por partes"
+    },
+    {
+     "hecha": true,
+     "texto": "Segundo cartel, para un taller de motos"
+    },
+    {
+     "hecha": true,
+     "texto": "Encastres cola de milano entre piezas"
+    },
+    {
+     "hecha": false,
+     "texto": "Canales continuos y suaves para el neón flex"
+    },
+    {
+     "hecha": false,
+     "texto": "Un solo tramo de neón por letra"
+    }
+   ],
+   "ultimaActividad": "2026-12-09T20:23:00-03:00",
+   "id": "carteles-neon"
+  },
+  {
+   "area": "prog",
+   "corto": "Coach LoL",
+   "descripcion": "Programa propio tipo Blitz o Porofessor para League of Legends, en ventana aparte y sin hacks.",
+   "estado": "activo",
+   "nombre": "Coach de LoL",
+   "orden": 13,
+   "tareas": [
+    {
+     "hecha": true,
+     "texto": "Definir qué hace y que no sea hack"
+    },
+    {
+     "hecha": false,
+     "texto": "Runas que se cargan solas en la selección"
+    },
+    {
+     "hecha": false,
+     "texto": "Build en partida según los enemigos"
+    },
+    {
+     "hecha": false,
+     "texto": "Estadísticas e historial"
+    },
+    {
+     "hecha": false,
+     "texto": "Consejos después de cada partida"
+    },
+    {
+     "hecha": false,
+     "texto": "Modo ARAM Caos con info de aumentos"
+    }
+   ],
+   "ultimaActividad": "2026-12-13T20:19:00-03:00",
+   "id": "coach-lol"
+  },
+  {
+   "area": "prog",
+   "corto": "Cómo sigue",
+   "descripcion": "Juego web para jugar en grupo: suena un pedacito de un tema y hay que seguirlo cantando o escribir la letra.",
+   "estado": "activo",
+   "nombre": "¿Cómo sigue?",
+   "orden": 12,
+   "tareas": [
+    {
+     "hecha": true,
+     "texto": "Definir el juego tipo \"En una nota\""
+    },
+    {
+     "hecha": true,
+     "texto": "Usar links de YouTube sin descargar canciones"
+    },
+    {
+     "hecha": true,
+     "texto": "Publicarlo en GitHub Pages"
+    },
+    {
+     "hecha": false,
+     "texto": "Probarlo jugando en grupo"
+    }
+   ],
+   "ultimaActividad": "2026-12-11T17:05:00-03:00",
+   "id": "como-sigue"
   },
   {
    "area": "crea",
@@ -427,8 +523,40 @@
   },
   {
    "area": "crea",
+   "corto": "Moto",
+   "descripcion": "Remodelar y arreglar la moto custom 200, con una simulación de cómo queda terminada.",
+   "estado": "activo",
+   "nombre": "Moto Custom",
+   "orden": 10,
+   "tareas": [
+    {
+     "hecha": true,
+     "texto": "Foto lateral con la silueta que quiere"
+    },
+    {
+     "hecha": false,
+     "texto": "Simulación de cómo queda terminada"
+    },
+    {
+     "hecha": false,
+     "texto": "Asiento único largo y unión con el tanque 5 cm más alta"
+    },
+    {
+     "hecha": false,
+     "texto": "Ver por qué no arranca sin cebador"
+    },
+    {
+     "hecha": false,
+     "texto": "Sumar las demás modificaciones"
+    }
+   ],
+   "ultimaActividad": "2026-12-10T11:50:00-03:00",
+   "id": "moto-custom"
+  },
+  {
+   "area": "crea",
    "corto": "Notebook Pro",
-   "descripcion": "Escritorio oscuro y minimalista con estética neón y acento magenta.",
+   "descripcion": "Escritorio oscuro, minimalista y profesional, con el logo de la marca.",
    "estado": "activo",
    "nombre": "Notebook Ultra Pro",
    "orden": 7,
@@ -456,15 +584,23 @@
     {
      "hecha": false,
      "texto": "Widget de Spotify (más adelante)"
+    },
+    {
+     "hecha": false,
+     "texto": "Fondo grafito con el logo de la marca"
+    },
+    {
+     "hecha": false,
+     "texto": "Barra de tareas y colores de Windows sobrios"
     }
    ],
-   "ultimaActividad": "2026-11-12T12:00:00-03:00",
+   "ultimaActividad": "2026-12-09T20:13:00-03:00",
    "id": "notebook-pro"
   },
   {
    "area": "prog",
    "corto": "Parlante",
-   "descripcion": "Parlante Bluetooth con los parlantes de la tele Crown y carcasa impresa en 3D estilo panel de búnker.",
+   "descripcion": "Parlante Bluetooth con los parlantes de la tele Crown y carcasa impresa en 3D estilo caja negra de avión.",
    "estado": "activo",
    "nombre": "Parlante Cassette",
    "orden": 9,
@@ -483,7 +619,7 @@
     },
     {
      "hecha": true,
-     "texto": "Diseño final: panel de búnker con manija de caño"
+     "texto": "Diseño final: caja negra de avión naranja flúor"
     },
     {
      "hecha": false,
@@ -502,7 +638,7 @@
      "texto": "Armar y probar"
     }
    ],
-   "ultimaActividad": "2026-12-06T15:00:00-03:00",
+   "ultimaActividad": "2026-12-07T21:52:00-03:00",
    "id": "parlante-cassette"
   },
   {
@@ -723,7 +859,9 @@
     "ingredia",
     "luna-rota",
     "parlante-cassette",
-    "smartwatch"
+    "smartwatch",
+    "coach-lol",
+    "moto-custom"
    ],
    "fecha": "2026-10-24T00:30:00-03:00",
    "origen": "red-proyectos",
@@ -803,6 +941,25 @@
    "origen": "parlante-cassette",
    "texto": "Separar las piezas de una impresión por color, así se cambia el filamento una sola vez",
    "id": "a020"
+  },
+  {
+   "destinos": [
+    "parlante-cassette",
+    "impresora-3d"
+   ],
+   "fecha": "2026-12-09T20:23:00-03:00",
+   "origen": "carteles-neon",
+   "texto": "Unir piezas grandes impresas en 3D con encastres cola de milano, sin pegar",
+   "id": "a021"
+  },
+  {
+   "destinos": [
+    "ingredia"
+   ],
+   "fecha": "2026-12-11T17:05:00-03:00",
+   "origen": "como-sigue",
+   "texto": "Publicar webs y juegos gratis con GitHub Pages",
+   "id": "a022"
   }
  ],
  "historial": [
@@ -833,10 +990,18 @@
   {
    "fecha": "2026-12-06",
    "n": 105707,
-   "pct": 44,
+   "aprendizajes": 13,
    "hechas": 28,
-   "total": 63,
-   "aprendizajes": 13
+   "pct": 44,
+   "total": 63
+  },
+  {
+   "fecha": "2026-12-13",
+   "n": 105708,
+   "pct": 42,
+   "hechas": 36,
+   "total": 85,
+   "aprendizajes": 15
   }
  ]
 }
