@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T20:59-03:00",
+ "actualizado": "2026-12-20T20:59-03:00",
  "proyectos": [
   {
    "area": "prog",
@@ -45,7 +45,7 @@
    "area": "crea",
    "corto": "Pelis del bar",
    "descripcion": "La colección de películas guardada y ordenada para las proyecciones del bar.",
-   "estado": "activo",
+   "estado": "pausa",
    "nombre": "Archivo de Pelis",
    "orden": 8,
    "tareas": [
@@ -100,6 +100,46 @@
    ],
    "ultimaActividad": "2026-10-09T12:00:00-03:00",
    "id": "bot-binance"
+  },
+  {
+   "area": "crea",
+   "corto": "Shorts",
+   "descripcion": "Canal de YouTube Shorts narrativos que dejan sensación de asombro: un mismo mundo con historias sueltas.",
+   "estado": "activo",
+   "nombre": "Canal de Shorts",
+   "orden": 11,
+   "tareas": [
+    {
+     "hecha": true,
+     "texto": "Elegir el tono: asombro, un mismo mundo, historias sueltas"
+    },
+    {
+     "hecha": false,
+     "texto": "Definir la identidad del canal por entrevista"
+    },
+    {
+     "hecha": false,
+     "texto": "Armar el universo y los personajes"
+    },
+    {
+     "hecha": false,
+     "texto": "Guía maestra para el arte y los storyboards"
+    },
+    {
+     "hecha": false,
+     "texto": "Primeros guiones"
+    },
+    {
+     "hecha": false,
+     "texto": "Publicar el primer Short"
+    },
+    {
+     "hecha": false,
+     "texto": "Volverlo un canal rentable"
+    }
+   ],
+   "ultimaActividad": "2026-12-17T21:27:00-03:00",
+   "id": "canal-shorts"
   },
   {
    "area": "crea",
@@ -237,7 +277,7 @@
    "area": "prog",
    "corto": "Impresora 3D",
    "descripcion": "Programa propio para calibrar e imprimir con la Ender 3 Neo, con informes e historial.",
-   "estado": "activo",
+   "estado": "pausa",
    "nombre": "Control Impresora 3D",
    "orden": 8,
    "tareas": [
@@ -433,7 +473,7 @@
    "area": "crea",
    "corto": "Luna Rota",
    "descripcion": "Juego propio dark fantasy neón nacido de Lineage 2: 3D low poly estilo PS1, para jugar con joystick.",
-   "estado": "activo",
+   "estado": "pausa",
    "nombre": "Luna Rota",
    "orden": 6,
    "tareas": [
@@ -459,7 +499,7 @@
     },
     {
      "hecha": false,
-     "texto": "Arte conceptual con Gemini y Copilot"
+     "texto": "Arte conceptual con generadores de imágenes gratis"
     },
     {
      "hecha": false,
@@ -861,7 +901,8 @@
     "parlante-cassette",
     "smartwatch",
     "coach-lol",
-    "moto-custom"
+    "moto-custom",
+    "canal-shorts"
    ],
    "fecha": "2026-10-24T00:30:00-03:00",
    "origen": "red-proyectos",
@@ -878,7 +919,7 @@
    ],
    "fecha": "2026-11-14T12:00:00-03:00",
    "origen": "luna-rota",
-   "texto": "Usar Gemini y Copilot gratis para hacer arte conceptual",
+   "texto": "Usar generadores de imágenes gratis para hacer arte conceptual",
    "id": "a012"
   },
   {
@@ -998,9 +1039,17 @@
   {
    "fecha": "2026-12-13",
    "n": 105708,
-   "pct": 42,
+   "aprendizajes": 15,
    "hechas": 36,
-   "total": 85,
+   "pct": 42,
+   "total": 85
+  },
+  {
+   "fecha": "2026-12-20",
+   "n": 105709,
+   "pct": 46,
+   "hechas": 32,
+   "total": 70,
    "aprendizajes": 15
   }
  ]
